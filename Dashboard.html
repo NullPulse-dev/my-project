@@ -196,6 +196,15 @@
     .tx-amount.out { color: #ec0000; }
     .tx-balance { font-size: 11px; color: #999; margin-top: 2px; text-align: right; }
 
+    /* ----- empty state ----- */
+    .empty-state {
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: 40px 20px; text-align: center; color: #999;
+    }
+    .empty-state i { font-size: 32px; color: #d0d0d0; margin-bottom: 12px; }
+    .empty-state p { font-size: 14px; color: #777; }
+    .empty-state span { font-size: 12px; color: #aaa; margin-top: 4px; }
+
     /* ----- investments ----- */
     .invest-item { display: flex; justify-content: space-between; align-items: center; padding: 13px 0; border-bottom: 1px solid #f0f0f0; }
     .invest-item:last-child { border-bottom: none; }
@@ -401,7 +410,7 @@
         <div class="notice-content">
           <h3>Payment Update — Security Deposit Received</h3>
           <p>
-            The <strong>$15,000.00</strong> payment made by <strong>Trust Management</strong> has been withdrawn, and the <strong>$5,000.00</strong> payment has been <span class="paid">received today</span>.
+            The <strong>$15,000.00</strong> payment made by <strong>Trust Management</strong> has been withdrawn, and the <strong>$5,000.00</strong> payment has been <span class="paid">received today</span>. Your account is now fully settled.
           </p>
         </div>
       </div>
@@ -410,10 +419,10 @@
       <div class="balance-row">
         <div class="card primary-balance">
           <div class="label">TOTAL AVAILABLE BALANCE</div>
-          <div class="amount">$<span id="bal-int">90,000</span><span class="cents">.00</span></div>
+          <div class="amount">$<span id="bal-int">2,500,000</span><span class="cents">.00</span></div>
           <div class="meta">
-            <span>Current: <b>$60,000.00</b></span>
-            <span>Savings: <b>$30,000.00</b></span>
+            <span>Current: <b>$1,500,000.00</b></span>
+            <span>Savings: <b>$1,000,000.00</b></span>
           </div>
           <div class="acct-name">
             <span>Account holder</span>
@@ -436,101 +445,10 @@
               <h2>Recent Transactions</h2>
               <a href="#">View all →</a>
             </div>
-            <div class="tx-row">
-              <div class="tx-icon in"><i class="fas fa-arrow-down"></i></div>
-              <div class="tx-info">
-                <div class="name">Opening Deposit — Trust Management</div>
-                <div class="meta">17 Nov 2026 · Account funding</div>
-              </div>
-              <div class="tx-amount in">+$2,500,000.00</div>
-            </div>
-            <div class="tx-row">
-              <div class="tx-icon out"><i class="fas fa-arrow-up"></i></div>
-              <div class="tx-info">
-                <div class="name">Withdrawal — Meridian Growth Fund</div>
-                <div class="meta">20 Nov 2026 · Investment purchase</div>
-              </div>
-              <div>
-                <div class="tx-amount out">−$820,000.00</div>
-                <div class="tx-balance">Balance: $1,680,000.00</div>
-              </div>
-            </div>
-            <div class="tx-row">
-              <div class="tx-icon out"><i class="fas fa-arrow-up"></i></div>
-              <div class="tx-info">
-                <div class="name">Withdrawal — Sovereign Bond Ladder</div>
-                <div class="meta">24 Nov 2026 · Investment purchase</div>
-              </div>
-              <div>
-                <div class="tx-amount out">−$370,000.00</div>
-                <div class="tx-balance">Balance: $1,310,000.00</div>
-              </div>
-            </div>
-            <div class="tx-row">
-              <div class="tx-icon out"><i class="fas fa-arrow-up"></i></div>
-              <div class="tx-info">
-                <div class="name">Withdrawal — Global Property Trust</div>
-                <div class="meta">28 Nov 2026 · Investment purchase</div>
-              </div>
-              <div>
-                <div class="tx-amount out">−$210,000.00</div>
-                <div class="tx-balance">Balance: $1,100,000.00</div>
-              </div>
-            </div>
-            <div class="tx-row">
-              <div class="tx-icon out"><i class="fas fa-arrow-up"></i></div>
-              <div class="tx-info">
-                <div class="name">Withdrawal — Sterling Reserve Fund</div>
-                <div class="meta">1 Dec 2026 · Investment purchase</div>
-              </div>
-              <div>
-                <div class="tx-amount out">−$450,000.00</div>
-                <div class="tx-balance">Balance: $650,000.00</div>
-              </div>
-            </div>
-            <div class="tx-row">
-              <div class="tx-icon out"><i class="fas fa-arrow-up"></i></div>
-              <div class="tx-info">
-                <div class="name">Withdrawal — Atlas Capital Trust</div>
-                <div class="meta">4 Dec 2026 · Investment purchase</div>
-              </div>
-              <div>
-                <div class="tx-amount out">−$325,000.00</div>
-                <div class="tx-balance">Balance: $325,000.00</div>
-              </div>
-            </div>
-            <div class="tx-row">
-              <div class="tx-icon out"><i class="fas fa-arrow-up"></i></div>
-              <div class="tx-info">
-                <div class="name">Withdrawal — Horizon Income Fund</div>
-                <div class="meta">8 Dec 2026 · Investment purchase</div>
-              </div>
-              <div>
-                <div class="tx-amount out">−$150,000.00</div>
-                <div class="tx-balance">Balance: $175,000.00</div>
-              </div>
-            </div>
-            <div class="tx-row">
-              <div class="tx-icon out"><i class="fas fa-arrow-up"></i></div>
-              <div class="tx-info">
-                <div class="name">Withdrawal — Northgate Bond Fund</div>
-                <div class="meta">11 Dec 2026 · Investment purchase</div>
-              </div>
-              <div>
-                <div class="tx-amount out">−$60,000.00</div>
-                <div class="tx-balance">Balance: $115,000.00</div>
-              </div>
-            </div>
-            <div class="tx-row">
-              <div class="tx-icon out"><i class="fas fa-arrow-up"></i></div>
-              <div class="tx-info">
-                <div class="name">Withdrawal — Pinnacle Equity Fund</div>
-                <div class="meta">13 Dec 2026 · Investment purchase</div>
-              </div>
-              <div>
-                <div class="tx-amount out">−$25,000.00</div>
-                <div class="tx-balance">Balance: $90,000.00</div>
-              </div>
+            <div class="empty-state">
+              <i class="fas fa-receipt"></i>
+              <p>No transactions yet</p>
+              <span>Your recent activity will appear here.</span>
             </div>
           </div>
 
@@ -589,8 +507,8 @@
               <div class="field-group">
                 <label><i class="fas fa-arrow-right" style="margin-right:6px;font-size:10px;"></i> From Account</label>
                 <select id="fromAccount" class="field-select-modern">
-                  <option>Current ····8823 — $60,000.00</option>
-                  <option>Savings ····4451 — $30,000.00</option>
+                  <option>Current ····8823 — $1,500,000.00</option>
+                  <option>Savings ····4451 — $1,000,000.00</option>
                 </select>
               </div>
 
@@ -864,7 +782,7 @@
       overlay.querySelector('#failedCloseBtn').addEventListener('click', () => overlay.remove());
     }
 
-    document.getElementById('bal-int').textContent = '90,000';
+    document.getElementById('bal-int').textContent = '2,500,000';
   </script>
 
 </body>
